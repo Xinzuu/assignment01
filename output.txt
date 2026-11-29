@@ -1,0 +1,7 @@
+2026-11-29 09:12:09 --- Disk check started ---
+2026-11-29 09:12:09 OK: / is 46% full
+2026-11-29 09:12:09 OK: /sys/firmware/efi/efivars is 31% full
+2026-11-29 09:12:09 OK: /boot is 20% full
+2026-11-29 09:12:09 OK: /boot/efi is 6% full
+2026-11-29 09:12:09 OK: /mnt is 1% full
+2026-11-29 09:12:09 --- Disk check finished ---
